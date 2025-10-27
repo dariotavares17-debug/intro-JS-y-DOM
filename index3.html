@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mostrar Ocultar</title>
+    <script>
+        function verOcultar() {
+            var imagen = document.querySelector("#foto");
+
+            if (imagen.style.display === "none") {
+                imagen.style.display = "block"; 
+            } else {
+                imagen.style.display = "none"; 
+            }
+        }
+    </script>
+</head>
+<body>
+    <img id="foto" src="images/golo.jpeg" alt="golo" style="width: 200px; height: 200px;">
+
+    <br><br>
+    <button onclick="verOcultar()">Pulsa</button>
+</body>
+</html>

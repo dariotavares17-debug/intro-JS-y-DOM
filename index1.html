@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cambiar Texto</title>
+      <script>
+        function cambiarTexto() {
+            var titulo = document.getElementById("titulo");
+            var boton = document.getElementById("btn");
+
+            if (titulo.innerText === "Página original") {
+                titulo.innerText = " Pongase a Estudiar";
+            } else {
+                titulo.innerText = "Página original";
+                boton.value = "Cambiar texto";
+            }
+        }
+    </script>
+</head>
+<body>
+    <h1 id="titulo">Página original</h1>
+    <input type="button" id="btn" value="Cambiar texto" onclick="cambiarTexto()">
+</body>
+</html>

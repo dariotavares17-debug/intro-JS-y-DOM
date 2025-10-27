@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cambiar Color</title>
+    <script>
+        function colorTexto(){
+            var elementos = document.getElementsByClassName("texto");
+
+            for (var i = 0; i < elementos.length; i++){
+                elementos[i].style.color = "green"; 
+            }
+        }
+    </script>
+</head>
+<body>
+    <p class="texto">Jose Dario Tavares Castro</p>
+    <p class="texto">Jose Dario Tavares Castro</p>
+    <p class="texto">Jose Dario Tavares Castro</p>
+
+    <button onclick="colorTexto()">Cambiar estilo</button>
+</body>
+</html>

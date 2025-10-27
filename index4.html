@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Secciones</title>
+  <script>
+    function cambioSeccion() {
+      var secciones = document.querySelectorAll("section");
+
+      for (var i = 0; i < secciones.length; i++) {
+        secciones[i].style.backgroundColor = "gray";
+        secciones[i].style.color = "darkblue";
+        secciones[i].style.padding = "10px";    
+      }
+    }
+  </script>
+</head>
+<body style="background-color: rgb(4, 65, 49);">
+  <section> 
+    <h1> Leon vs Atlas</h1>
+    <img src="images/LvsA.jpg" alt="LeonvsAtlas">
+  </section>
+  <br><br>
+  <section>
+    <h2> America vs Mazatlan </h2>
+    <img src="images/AvsM.jpg" alt="AmericavsMazatlan">
+  </section>
+  <br><br>
+  <section> 
+    <h3> chivas vs san luis </h3>
+    <img src="images/CvsS.jpg" alt="ChivasvsSanluis">
+  </section>
+  
+  <br>
+  <button onclick="cambioSeccion()"> CAMBIO FONDO </button>
+</body>
+</html>
